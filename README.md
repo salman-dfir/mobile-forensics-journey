@@ -1,10 +1,12 @@
-# Mobile Digital Forensics Journey — Salman Nafees Khan
+# Mobile Digital Forensics & Android Incident Response Portfolio
+**Salman Nafees Khan** | Aspiring Mobile Forensics & DFIR Investigator  
 
-## Level 1: Evidence Preservation & Lock States
+### About Me
+I am a self-taught Mobile Digital Forensics enthusiast with **8+ years of deep, hands-on experience troubleshooting Android software, partitions, bootloaders, and OS internals**. Combining my practical Android expertise with foundational knowledge in networking, Python, and certified computer applications (DCA & CCC), I am documenting my structured journey into **Mobile Forensics, Deleted Data Recovery, Scam APK Dissection, and Cybercrime Investigation**.
 
-### Topic 1: Volatile vs. Non-Volatile Data & BFU/AFU States
-- **Volatile Data (RAM):** Temporary memory. If a phone restarts or the battery hits 0%, RAM is wiped permanently—losing live network IPs, running spyware processes, and decryption keys.
-- **Non-Volatile Data (Storage):** Permanent memory (photos, chats, APKs), but encrypted until unlocked.
-- **BFU (Before First Unlock):** Phone just restarted; PIN not entered yet. Decryption keys are locked in hardware—almost no data can be extracted.
-- **AFU (After First Unlock):** Phone unlocked at least once after boot. Decryption keys stay loaded in RAM, allowing forensic extraction.
-- **First-Responder Rule:** Check lock state -> Plug in charger immediately -> Turn ON Airplane Mode -> Never reboot the phone.
+### What You Will Find in This Repository
+- **`/notes` — Structured Study Logs:** Deep-dive technical notes written in my own words covering evidence preservation, Indian cyber law (IT Act 2000 & BSA Section 63), Android file systems (EXT4/F2FS), and SQLite/WAL forensics.
+- **`/case-reports` — Practical Investigation Reports:** End-to-end mock cybercrime case walkthroughs reconstructing timelines, recovering deleted artifacts, and tracing malicious Android APKs.
+- **Progress Tracker Below:** A transparent, topic-by-topic log of my continuous self-paced learning and lab work.
+
+---
