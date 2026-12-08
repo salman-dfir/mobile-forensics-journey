@@ -1,0 +1,11 @@
+Topic 1.1: Volatile vs. Non-Volatile Data & BFU vs. AFU Lock States
+
+Volatile:- Means temprary file where saved the apps data of the phone, if device restart or charge get down to 0% all data goes wiped out.
+
+non-volatile:- Permanent storage of all apps data in phone, no matter you restart or low battery , it will never change
+
+BFUs:-  Before First Unlock , it means if you restart you phone screen lock demand "pin required after restart or reboot", untill you enter pin, 
+        the phones encryptions system does`nt acticavate , it means as a forensics you cant access any type of data as a clue.
+
+AFUs:   After First Unlock, its means phone is not restarted yet or rebooted , as a forensics it is golden stage you can access lots of clues or data
+        like phonecall,sms,attackers-ip,spy-malware, etc.
