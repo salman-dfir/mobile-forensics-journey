@@ -1,4 +1,3 @@
-Topic 1.1: Volatile vs. Non-Volatile Data & BFU vs. AFU Lock States
 
 Volatile:- Means temprary file where saved the apps data of the phone, if device restart or charge get down to 0% all data goes wiped out.
 
@@ -9,3 +8,13 @@ BFUs:-  Before First Unlock , it means if you restart you phone screen lock dema
 
 AFUs:   After First Unlock, its means phone is not restarted yet or rebooted , as a forensics it is golden stage you can access lots of clues or data
         like phonecall,sms,attackers-ip,spy-malware, etc.
+
+Cryptography:- A digital signature or fingerprint of a file 
+
+if you change any dot or comma or any a single word it will change the hash value completely different from first.
+
+MD5 ( 64-bit, 32 characters ):- A old way to encrypt the file, its old but very fast , but some forensics experts make file encryption but after some procedure 
+      its give same hash , thats called "hash collision".
+
+SHA-256 ( 128-bit, 64 characters ) :- A modern way to encrypt the data it is more secure and acceptable in court, and this encryption method can`t collision
+                                      means , it can make duplicate of hash.
