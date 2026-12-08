@@ -6,9 +6,9 @@
 
 ## Level 1: Evidence Preservation & Legal Rules
 - [x] **1.1 Theory:** Volatile (RAM) vs. Non-Volatile Data & BFU vs. AFU Lock States
-- [ ] **1.2 Theory:** Cryptographic Hashing (MD5 & SHA-256) & Evidence Integrity
-- [ ] **1.3 Lab:** Hash 3 test files with **HashMyFiles** & verify hash changes after editing 1 character
-- [ ] **1.4 Theory:** Chain of Custody, Write-Blocking & First-Responder Seizure Rules
+- [x] **1.2 Theory:** Cryptographic Hashing (MD5 & SHA-256) & Evidence Integrity
+- [x] **1.3 Lab:** Hash 3 test files with **HashMyFiles** & verify hash changes after editing 1 character
+- [x] **1.4 Theory:** Chain of Custody, Write-Blocking & First-Responder Seizure Rules
 - [ ] **1.5 Theory:** Indian Cyber Law — IT Act 2000 & Section 63 of Bharatiya Sakshya Adhiniyam (BSA)
 - [ ] **1.6 Lab:** Install **ADB** & **DB Browser for SQLite** on Windows 10 and extract a basic logical backup
 - [ ] **1.7 Milestone Note:** Write a 1-page summary in my own words on seizing & preserving an Android phone
